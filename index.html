@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выживание в горах</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Руководство по выживанию в горах</h1>
+        <p>Краткий гайд для начинающих туристов</p>
+    </header>
+
+    <nav>
+        <a href="#prep">Подготовка</a>
+        <a href="#stop">Правило S.T.O.P.</a>
+        <a href="#gear">Снаряжение</a>
+        <a href="#firstaid">Первая помощь</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="prep">
+            <h2>1. Подготовка — самое важное</h2>
+            <p>Горы не прощают ошибок. Перед тем как отправиться в поход, нужно выполнить базовые правила:</p>
+            
+            <div class="card">
+                <h3>Маршрут</h3>
+                <p>Всегда сообщайте близким или спасателям свой точный маршрут и время возвращения.</p>
+            </div>
+            <div class="card">
+                <h3>Погода</h3>
+                <p>Проверяйте прогноз погоды. Если обещают дождь или снег — лучше перенести поход.</p>
+            </div>
+            <div class="card">
+                <h3>Физическая форма</h3>
+                <p>Оценивайте свои силы. Если вы устали, лучше развернуться и пойти обратно.</p>
+            </div>
+        </section>
+
+        <section id="stop">
+            <h2>2. Что делать, если заблудился? (Правило S.T.O.P.)</h2>
+            <p>Паника — главный враг. Если вы поняли, что потерялись, следуйте этому алгоритму:</p>
+            <ul>
+                <li><strong>S - Stop (Стой):</strong> Остановитесь. Сядьте, выпейте воды, успокойтесь.</li>
+                <li><strong>T - Think (Думай):</strong> Вспомните, как вы шли. Где был последний знакомый ориентир?</li>
+                <li><strong>O - Observe (Осмотрись):</strong> Посмотрите вокруг. Есть ли укрытие, вода? Какая сейчас погода? Скоро ли стемнеет?</li>
+                <li><strong>P - Plan (Планируй):</strong> Если до ночи меньше 2 часов, начинайте делать укрытие и разводить костер. Экономьте еду и воду.</li>
+            </ul>
+
+            <div class="warning-box">
+                <strong>Правило трех троек:</strong><br>
+                Человек может прожить 3 минуты без воздуха, 3 дня без воды, 3 недели без еды. Но от переохлаждения можно погибнуть всего за 3 часа! Защита от холода — приоритет номер один.
+            </div>
+        </section>
+
+        <section id="gear">
+            <h2>3. Чек-лист снаряжения (нажми, чтобы отметить)</h2>
+            <p>Собери рюкзак по этому списку. Кликай на пункты, которые уже положил!</p>
+            
+            <div class="checklist-item" onclick="this.classList.toggle('done')">Рюкзак (удобный, по размеру)</div>
+            <div class="checklist-item" onclick="this.classList.toggle('done')">Карта и компас (или скачанные оффлайн-карты на телефон)</div>
+            <div class="checklist-item" onclick="this.classList.toggle('done')">Вода (минимум 1.5 литра на человека)</div>
+            <div class="checklist-item" onclick="this.classList.toggle('done')">Еда (энергетические батончики, орехи)</div>
+            <div class="checklist-item" onclick="this.classList.toggle('done')">Налобный фонарик (+ запасные батарейки)</div>
+            <div class="checklist-item" onclick="this.classList.toggle('done')">Спички в пакетике или зажигалка</div>
+            <div class="checklist-item" onclick="this.classList.toggle('done')">Теплая кофта и куртка от дождя</div>
+            <div class="checklist-item" onclick="this.classList.toggle('done')">Личная аптечка (бинты, пластыри, обезболивающее)</div>
+        </section>
+
+        <section id="firstaid">
+            <h2>4. Первая помощь (База)</h2>
+            
+            <div class="card">
+                <h3>Переохлаждение</h3>
+                <p><strong>Симптомы:</strong> сильная дрожь, слабость, вялость.</p>
+                <p><strong>Что делать:</strong> найти укрытие от ветра, переодеть в сухую одежду, дать теплое (не горячее) сладкое питье.</p>
+                <p><strong>Нельзя:</strong> давать алкоголь или растирать снегом!</p>
+            </div>
+
+            <div class="card">
+                <h3>Кровотечение или травма</h3>
+                <p>При сильном кровотечении нужно наложить давящую повязку. Если кровь бьет фонтаном (артериальное) — наложить жгут выше раны и обязательно записать время наложения.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Lab 9, Talgat Nurzhan</p>
+    </footer>
+
+</body>
+</html>
